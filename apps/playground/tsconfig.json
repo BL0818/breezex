@@ -1,0 +1,13 @@
+﻿{
+  "extends": "@breezex/config/tsconfig/react-app",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": ["vite/client"],
+    "paths": {
+      "@breezex/ui": ["../../packages/ui/src/index.ts"],
+      "@breezex/utils": ["../../packages/utils/src/index.ts"],
+      "@breezex/types": ["../../packages/types/src/index.ts"]
+    }
+  },
+  "include": ["src", ".storybook"]
+}

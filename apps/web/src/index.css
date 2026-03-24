@@ -1,0 +1,67 @@
+@import '@unocss/reset/tailwind.css';
+
+:root {
+  --color-bg-base: 247 248 252;
+  --color-fg-base: 21 24 35;
+  --color-surface: 255 255 255;
+  --color-border: 206 214 228;
+  --color-glass: 255 255 255;
+
+  color-scheme: light;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] {
+  --color-bg-base: 11 15 27;
+  --color-fg-base: 236 241 255;
+  --color-surface: 20 27 45;
+  --color-border: 58 70 101;
+  --color-glass: 28 37 60;
+
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-bg-base: 11 15 27;
+    --color-fg-base: 236 241 255;
+    --color-surface: 20 27 45;
+    --color-border: 58 70 101;
+    --color-glass: 28 37 60;
+
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Sora', 'Manrope', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  background:
+    radial-gradient(1200px 700px at 88% -14%, rgb(94 106 210 / 0.14), transparent 70%),
+    radial-gradient(900px 520px at -16% 100%, rgb(99 102 241 / 0.12), transparent 68%),
+    rgb(var(--color-bg-base));
+  color: rgb(var(--color-fg-base));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@breezex/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig/base": "./tsconfig/base.json",
+    "./tsconfig/react-app": "./tsconfig/react-app.json",
+    "./tsconfig/library": "./tsconfig/library.json"
+  },
+  "scripts": {
+    "dev": "node -e \"console.log('config package has no dev server')\"",
+    "build": "node -e \"console.log('config package has no build output')\"",
+    "lint": "node -e \"console.log('config package lint skipped')\"",
+    "typecheck": "node -e \"console.log('config package typecheck skipped')\"",
+    "test": "node -e \"console.log('config package has no tests')\"",
+    "e2e": "node -e \"console.log('config package has no e2e')\"",
+    "size": "node -e \"console.log('config package size check skipped')\""
+  }
+}

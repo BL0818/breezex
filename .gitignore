@@ -1,0 +1,24 @@
+﻿node_modules
+.pnpm-store
+.turbo
+coverage
+storybook-static
+**/dist
+**/.turbo
+**/node_modules
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
+.env.*
+!.env.example
+
+# Build cache files
+*.tsbuildinfo

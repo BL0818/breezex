@@ -1,0 +1,7 @@
+﻿{
+  "extends": "@breezex/config/tsconfig/library",
+  "compilerOptions": {
+    "baseUrl": "."
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@breezex/types",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "lint": "pnpm run typecheck",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node -e \"console.log('packages/types 暂无测试')\"",
+    "e2e": "node -e \"console.log('packages/types 无 e2e 测试')\"",
+    "size": "node ../../scripts/check-size.mjs types"
+  },
+  "devDependencies": {
+    "@breezex/config": "workspace:*"
+  }
+}

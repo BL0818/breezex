@@ -1,0 +1,9 @@
+﻿@import "../../web/src/index.css";
+
+body {
+  margin: 0;
+}
+
+#storybook-root {
+  min-height: 100vh;
+}
